@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "express": "^5.2.1",
-    "hbs": "^4.3.1"
+    "hbs": "^4.4.0"
   },
   "devDependencies": {
     "dotenv": "^18.0.4"
